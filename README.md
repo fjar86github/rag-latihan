@@ -1,0 +1,2 @@
+# rag-latihan
+latihan rag
